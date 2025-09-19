@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plánovač Hydratace</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Denní Hydratace</h1>
+        <p class="subtitle">Tvůj cíl: 2 litry vody</p>
+        
+        <div class="progress-bar-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        
+        <div id="water-amount-display" class="water-amount">
+            0 ml / 2000 ml
+        </div>
+        
+        <div class="button-group">
+            <button class="add-btn" data-amount="250">+ 250 ml</button>
+            <button class="add-btn" data-amount="500">+ 500 ml</button>
+            <button class="add-btn" data-amount="1000">+ 1000 ml</button>
+        </div>
+
+        <button id="reset-btn" class="reset-btn">Resetovat den</button>
+        
+        <div id="message" class="message"></div>
+        
+        <!-- Kontejner pro obrázek Vaso Patejdla -->
+        <div id="image-container">
+            <!-- Ujistěte se, že soubor vaso-patejdl.jpeg je ve stejné složce jako index.html -->
+            <img id="image-display" src="vaso-patejdl.jpeg" alt="Obrázek Vaso Patejdla" class="hidden">
+        </div>
+
+    </div>
+
+    <!-- Externí knihovna pro konfety -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
